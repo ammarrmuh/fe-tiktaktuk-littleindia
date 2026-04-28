@@ -65,10 +65,15 @@ function AppRoutes() {
       {/* Public browsing (no login needed) */}
       <Route path="/events" element={<AppLayout><EventPage /></AppLayout>} />
       <Route path="/venues" element={<AppLayout><VenuePage /></AppLayout>} />
-      <Route path="/artists" element={<AppLayout><ArtistPage /></AppLayout>} />
       <Route path="/ticket-categories" element={<AppLayout><TicketCategoryPage /></AppLayout>} />
       <Route path="/promotions" element={<AppLayout><PromotionPage /></AppLayout>} />
 
+      {/* Protected: login required */}
+      <Route path="/artists" element={
+        <ProtectedRoute>
+          <AppLayout><ArtistPage /></AppLayout>
+        </ProtectedRoute>
+      } />
       {/* Protected: semua role yang sudah login */}
       <Route path="/dashboard" element={
         <ProtectedRoute>
