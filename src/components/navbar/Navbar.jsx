@@ -6,11 +6,8 @@ import './Navbar.css';
 
 // ---- Menu definitions per role ----
 const guestMenu = [
-  { label: 'Cari Event', path: '/events' },
-  { label: 'Venue', path: '/venues' },
-  { label: 'Artis', path: '/artists' },
-  { label: 'Kategori Tiket', path: '/ticket-categories' },
-  { label: 'Promosi', path: '/promotions' },
+  { label: 'Login', path: '/login' },
+  { label: 'Daftar', path: '/register' },
 ];
 
 const adminMenu = [
